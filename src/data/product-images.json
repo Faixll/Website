@@ -9,6 +9,7 @@
     "goat-local",
     "hawar-local",
     "kabsa-barriah-2",
+    "kabsa-barriah-2-open",
     "naimi-local",
     "najdi-local"
   ],
@@ -16,7 +17,11 @@
     "hawar-local": 4,
     "naimi-local": 4,
     "najdi-local": 3,
-    "goat-local": 4
+    "goat-local": 4,
+    "burger-beef": 2,
+    "burger-beef-open": 2,
+    "kabsa-barriah-2": 2,
+    "kabsa-barriah-2-open": 1
   },
   "illustrative": [],
   "alt": {
@@ -45,26 +50,32 @@
       "ar": "أقراص برجر نيئة على ورق زبدة"
     },
     "burger-beef": {
-      "en": "Closed burger box with buns, lettuce, tomato, onion, cheese, sauces and patties beside it",
-      "ar": "بوكس برجر مغلق والمكونات بجانبه: خبز، خس، طماطم، بصل، جبن، صلصات وأقراص لحم"
+      "en": "Closed rectangular Albada beef burger box, cream with a red band, marked 6 pieces",
+      "ar": "بوكس برجر لحم بقري من البدع، مستطيل ومغلق، كريمي بشريط أحمر ومكتوب عليه ٦ قطع"
     },
     "burger-beef-open": {
-      "en": "Open burger box: six patties, buns, lettuce, tomato, onion, cheese and two sauces",
-      "ar": "بوكس برجر مفتوح: ٦ أقراص لحم، خبز، خس، طماطم، بصل، جبن وصلصتان"
+      "en": "Open rectangular Albada burger box: six beef patties, six buns, lettuce, tomato, red onion, cheese slices and two sauces",
+      "ar": "بوكس برجر البدع المستطيل مفتوح: ٦ أقراص لحم بقري، ٦ أرغفة خبز، خس، طماطم، بصل أحمر، شرائح جبن وصلصتان"
     },
     "burger-beef-ingredients": {
       "en": "Open burger box with the ingredients flying around it",
       "ar": "بوكس برجر مفتوح والمكونات تتطاير حوله"
     },
     "kabsa-barriah-2": {
-      "en": "Open Barriah kabsa kit for two: Naimi lamb, onions, garlic, cilantro, rice and whole spices",
-      "ar": "علبة كبسة برية مفتوحة لشخصين: لحم نعيمي، بصل، ثوم، كزبرة، رز وبهارات صحيحة"
+      "en": "Closed rectangular Albada Barriah kabsa kit box: Naimi meat, serves two, cook at home",
+      "ar": "علبة كبسة برية من البدع، مستطيلة ومغلقة: لحم نعيمي، تكفي شخصين، اطبخ في المنزل"
+    },
+    "kabsa-barriah-2-open": {
+      "en": "Open rectangular Barriah kabsa kit for two: Naimi lamb chops, onions, garlic, cilantro, rice, whole spices, pepper and coarse salt",
+      "ar": "علبة كبسة برية مستطيلة مفتوحة لشخصين: ريش لحم نعيمي، بصل، ثوم، كزبرة، رز، بهارات صحيحة، فلفل وملح خشن"
     }
   },
   "gallery": {
     "burger-beef": [
-      "burger-beef-open",
-      "burger-beef-ingredients"
+      "burger-beef-open"
+    ],
+    "kabsa-barriah-2": [
+      "kabsa-barriah-2-open"
     ]
   }
 }
